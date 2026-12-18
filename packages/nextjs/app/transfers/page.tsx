@@ -7,6 +7,7 @@ import { useTargetNetwork } from "~~/hooks/scaffold-eth";
 
 const Transfers: NextPage = () => {
   const { targetNetwork } = useTargetNetwork();
+  // eslint-disable-next-line @typescript-eslint/no-deprecated
   const { data: transferEvents, isLoading } = useScaffoldEventHistory({
     contractName: "YourCollectible",
     eventName: "Transfer",
